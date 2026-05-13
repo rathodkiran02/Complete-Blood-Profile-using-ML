@@ -146,13 +146,9 @@ venv.bak/
 
 # Project-specific
 .DS_Store
-Complete-Blood-Cell-Count-Dataset-master/
 yolov8n.pt
 predicted_outputs/
 predicted_outputs_2/
-*.jpg
-*.jpeg
-*.png
 *.pptx
 
 # Spyder project settings
